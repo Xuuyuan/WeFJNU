@@ -3,7 +3,7 @@ aside: false
 ---
 # 公共体育理论考试题库
 
-更新于 2025 年。<a class="vp-button" href="/files/tiku-sports-theory-test_2025.xlsx" download="步道乐跑公共体育理论考试题库（2025版）.xlsx" style="text-decoration: none">
+更新于 2026 年。经检验，2026 年题库与 2025 年无任何差异。<a class="vp-button" href="/files/tiku-sports-theory-test_2025.xlsx" download="步道乐跑公共体育理论考试题库（2025版）.xlsx" style="text-decoration: none">
   点击下载Excel文件
 </a>
 
