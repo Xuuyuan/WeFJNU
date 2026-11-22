@@ -9,3 +9,11 @@ docs/public/assets/pdfjs/standard_fonts
 
 # 操作系统文件
 .DS_Store
+
+# 临时文件
+
+templates/tex/paper.aux
+templates/tex/paper.log
+templates/tex/paper.out
+templates/tex/paper.pdf
+templates/tex/paper.synctex.gz
