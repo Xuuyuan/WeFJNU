@@ -6,6 +6,16 @@
         "text": "期中考试试卷",
         "items": [
           {
+            "id": "26-27-1-mathA-mid-paper",
+            "title": "26-27(上) 原卷",
+            "pdfLink": "/pdfs/mathA/26-27-1-mathA-mid-paper.pdf"
+          },
+          {
+            "id": "26-27-1-mathA-mid-key",
+            "title": "26-27(上) 答案（AI）",
+            "pdfLink": "/pdfs/mathA/26-27-1-mathA-mid-key.pdf"
+          },
+          {
             "id": "25-26-1-mathA-mid-paper",
             "title": "25-26(上) 原卷",
             "pdfLink": "/pdfs/mathA/25-26-1-mathA-mid-paper.pdf"
@@ -271,6 +281,16 @@
         "text": "期中考试试卷",
         "items": [
           {
+            "id": "26-27-1-mathB-mid-paper",
+            "title": "26-27(上) 原卷",
+            "pdfLink": "/pdfs/mathB/26-27-1-mathB-mid-paper.pdf"
+          },
+          {
+            "id": "26-27-1-mathB-mid-key",
+            "title": "26-27(上) 答案（AI）",
+            "pdfLink": "/pdfs/mathB/26-27-1-mathB-mid-key.pdf"
+          },
+          {
             "id": "25-26-1-mathB-mid-paper",
             "title": "25-26(上) 原卷",
             "pdfLink": "/pdfs/mathB/25-26-1-mathB-mid-paper.pdf"
@@ -466,6 +486,16 @@
         "text": "期中考试试卷",
         "items": [
           {
+            "id": "26-27-1-mathC-mid-paper",
+            "title": "26-27(上) 原卷",
+            "pdfLink": "/pdfs/mathC/26-27-1-mathC-mid-paper.pdf"
+          },
+          {
+            "id": "26-27-1-mathC-mid-key",
+            "title": "26-27(上) 答案（AI）",
+            "pdfLink": "/pdfs/mathC/26-27-1-mathC-mid-key.pdf"
+          },
+          {
             "id": "25-26-1-mathC-mid-paper",
             "title": "25-26(上) 原卷",
             "pdfLink": "/pdfs/mathC/25-26-1-mathC-mid-paper.pdf"
@@ -521,6 +551,16 @@
         "text": "期中考试试卷",
         "items": [
           {
+            "id": "26-27-1-mathD-mid-paper",
+            "title": "26-27 原卷",
+            "pdfLink": "/pdfs/mathD/26-27-1-mathD-mid-paper.pdf"
+          },
+          {
+            "id": "26-27-1-mathD-mid-key",
+            "title": "26-27 答案（AI）",
+            "pdfLink": "/pdfs/mathD/26-27-1-mathD-mid-key.pdf"
+          },
+          {
             "id": "25-26-1-mathD-mid-paper",
             "title": "25-26 原卷",
             "pdfLink": "/pdfs/mathD/25-26-1-mathD-mid-paper.pdf"
@@ -540,6 +580,16 @@
       {
         "text": "期中考试试卷",
         "items": [
+          {
+            "id": "26-27-1-linear-algebra-mid-paper",
+            "title": "26-27-1 原卷",
+            "pdfLink": "/pdfs/linear-algebra/26-27-1-linear-algebra-mid-paper.pdf"
+          },
+          {
+            "id": "26-27-1-linear-algebra-mid-key",
+            "title": "26-27-1 答案（AI）",
+            "pdfLink": "/pdfs/linear-algebra/26-27-1-linear-algebra-mid-key.pdf"
+          },
           {
             "id": "25-26-2-linear-algebra-mid-paper",
             "title": "25-26-2 原卷",

@@ -44,11 +44,16 @@
   {\centering\small #1\par}%
 }
 
-% 答案标题，含卷别时保留卷别。
-\newcommand{\wefjnukeytitle}[1]{%
-  \hypersetup{pdftitle={#1}}%
-  {\centering\zihao{3}\bfseries #1\par}%
-  \smallskip
+% 学年学期（可为空）、答案主标题（含卷别时保留卷别）。主标题同时写入 PDF 元数据。
+\newcommand{\wefjnukeytitle}[2]{%
+  \hypersetup{pdftitle={#2}}%
+  \begingroup\centering
+  \if\relax\detokenize{#1}\relax\else
+    {\normalsize\textbf{福建师范大学数学与统计学院}\enspace\textbar\enspace #1\par}%
+    \smallskip
+  \fi
+  {\zihao{3}\bfseries #2\par}%
+  \endgroup\smallskip
 }
 
 % 在已知考试信息下方标注实际使用的模型。
