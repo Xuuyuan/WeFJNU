@@ -21,11 +21,13 @@
 \fancypagestyle{plain}{\wefjnufooter}
 \pagestyle{wefjnu}
 
+\newcommand{\wefjnucollege}{福建师范大学数学与统计学院}
+
 % 可选标题字号、学年学期、完整标题。标题同时写入 PDF 元数据。
 \newcommand{\wefjnutitle}[3][2]{%
   \hypersetup{pdftitle={#3}}%
   \begingroup\centering
-  {\normalsize\textbf{福建师范大学数学与统计学院}\enspace\textbar\enspace #2\par}%
+  {\normalsize\textbf{\wefjnucollege}\enspace\textbar\enspace #2\par}%
   \smallskip
   {\zihao{#1}\bfseries #3\par}%
   \endgroup\smallskip
@@ -49,7 +51,7 @@
   \hypersetup{pdftitle={#2}}%
   \begingroup\centering
   \if\relax\detokenize{#1}\relax\else
-    {\normalsize\textbf{福建师范大学数学与统计学院}\enspace\textbar\enspace #1\par}%
+    {\normalsize\textbf{\wefjnucollege}\enspace\textbar\enspace #1\par}%
     \smallskip
   \fi
   {\zihao{3}\bfseries #2\par}%
